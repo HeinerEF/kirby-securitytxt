@@ -71,6 +71,7 @@ Kirby::plugin(
             
           endif;
         }
+  
       ],
     ],
   ]
