@@ -32,9 +32,9 @@ Kirby::plugin(
     'routes' => [
       [
         'pattern' => [
-                      'security.txt',
-                      '.well-known/security.txt'
-                     ],
+          'security.txt',
+          '.well-known/security.txt'
+        ],
         'action'  => function() {
           if (site()->securityshowsecuritytxt()->isTrue()):
             if (site()->securityoptions() == 'date'):
