@@ -5,7 +5,8 @@ On August 6, 2026, *heise.de* published an article [Missing contact option: Germ
 This “**SecurityTxt**” plugin makes it possible to implement the requirements of **RFC 9116** in the “*Kirby style*”. It does not *yet* support "PGP signatures"; even the German BSI does not sign its "`security.txt`" file (as of September 4, 2026).
 
 The plugin also includes a "`securitytxt.yml`" blueprint, which provides the necessary input fields on the panel's dashboard (home page). It also provides important guidance and strategies regarding website operators’ legitimate concerns about data protection, particularly concerning critical email addresses.
-Details on how to set up these input fields are described in the "**Setup**" section.
+
+Details on how to set up these input fields are described in the "**Setup**" section of *this* **README.md** and in the following hardcopy:
 
 ![the SecurityTxt plugin](docs/screenshot_security-panel.png "security.txt in accordance with RFC 9116")
 
