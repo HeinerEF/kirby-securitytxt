@@ -41,12 +41,16 @@ Kirby::plugin(
           if (site()->securityshowsecuritytxt()->isTrue()):
             
             if (site()->securityoptions() == 'date'):
+              
               $expiresDate = site()->securityexpires()->toDate('Y-m-d\TH:i:s\Z');
+              
             else:
+              
               $expiresDate = new Date('last day of last month 12:00'); // this base date for the expiration date changes only once a month
               $interval = DateInterval::createFromDateString(site()->securityvalidity());
               $expiresDate->add($interval);
               $expiresDate = str_replace(' ', 'T', substr($expiresDate->toString('datetime'), 0, 19)) . 'Z'; // 'Z' (= 'UTC' = 'GMT'), not 'z' according to the RFC errata dated 2022-12-10 to Section 2.5.5 !
+              
             endif;
             
             $canonicalUrl = kirby()->url() . '/.well-known/security.txt'; // this URL does NOT include the language code (such as "/en/")!
