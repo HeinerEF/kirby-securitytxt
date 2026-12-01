@@ -72,6 +72,7 @@ Kirby::plugin(
             return false; // = "security.txt" not found
             
           endif;
+          
         }
       ],
   
