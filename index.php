@@ -27,9 +27,11 @@ use Kirby\Toolkit\Date;
 Kirby::plugin(
   name: 'heineref/securitytxt',
   extends: [
+  
     'blueprints' => [ // look also at: "/site/blueprints/tabs", which overwrite the following file(s)
       'tabs/securitytxt' => __DIR__ . '/blueprints/tabs/securitytxt.yml',
     ],
+  
     'routes' => [
       [
         'pattern' => [
