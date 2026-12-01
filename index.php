@@ -11,7 +11,7 @@
  * it does not implements a "PGP Signature" yet. The German BSI does not signs it "security.txt" yet (as of 2026-09-04).
  *
  * @author        HeinerEF
- * @last update   2026-12-01 by HeinerEF (first attempt: changes to the text formatting to meet the @Kirby Team's requirements)
+ * @last update   2026-12-01 by HeinerEF (first changes to the text formatting to meet the @Kirby Team's requirements)
  * @updated       2026-10-03 by HeinerEF (new plugin structure by Nico)
  * @updated       2026-09-25 by HeinerEF
  * @updated       2026-09-19 by HeinerEF
