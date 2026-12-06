@@ -2,7 +2,7 @@
   "name": "heineref/kirby-securitytxt",
   "description": "'SecurityTxt' creates a 'security.txt' file in accordance with RFC 9116",
   "type": "kirby-plugin",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "time": "2026-12-06",
   "license": "MIT",
   "keywords": [
