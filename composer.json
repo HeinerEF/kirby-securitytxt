@@ -13,6 +13,8 @@
     "kirby-cms",
     "kirby-plugin",
     "rfc9116",
+    "multilingual",
+    "singlelingual",
     "SecurityTxt",
     "HeinerEF"
   ],
