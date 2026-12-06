@@ -6,10 +6,9 @@ This “**SecurityTxt**” plugin makes it possible to implement the requirement
 
 The plugin also includes a "`securitytxt.yml`" blueprint, which provides the necessary input fields on the panel's dashboard (home page). It also provides important guidance and strategies regarding website operators’ legitimate concerns about data protection, particularly concerning critical email addresses.
 
-Details on how to set up these input fields are described in the "**Setup**" section of *this* **README.md** and in the following hardcopy (or look at: ./docs/screenshot_security-panel.png):
+Details on how to set up these input fields are described in the "**Setup**" section of *this* **README.md** and in the following hardcopy (or look at: "`./docs/screenshot_security-panel.png`"):
 
 ![the SecurityTxt plugin](docs/screenshot_security-panel.png "security.txt in accordance with RFC 9116")
-
 
 ## Installation
 
@@ -36,6 +35,12 @@ git submodule add https://github.com/HeinerEF/kirby-securitytxt.git site/plugins
 
 
 ## Setup
+
+### Other translations
+
+Place your translation files for other languages (they must be PHP files) in the plugin's "./translations" subfolder.
+
+That's it, **no** configuration needed.
 
 ### Blueprint
 
@@ -74,19 +79,19 @@ On the input page of the panel dashboard (home page), after successfully setting
 
 For example, you can enter the following in the "**Security Base Text**" field:
 
->     # RFC 9116: security.txt
->     # ----------------------
+>      # RFC 9116: security.txt
+>      # ----------------------
 >
->     # Our security address
->     Contact: mailto:bugs@example.com
->     Contact: tel:+49-9999-99999-999
->     Contact: %url%/report-security-vulnerabilities
->     # Preferred-Languages
->     Preferred-Languages: de, en
->     # Our security policy
->     Policy: %url%/security-policy
->     # Our security acknowledgments page
->     Acknowledgments: %url%/hall-of-fame
+>      # Our security address
+>      Contact: mailto:bugs@example.com
+>      Contact: tel:+49-9999-99999-999
+>      Contact: %url%/report-security-vulnerabilities
+>      # Preferred-Languages
+>      Preferred-Languages: de, en
+>      # Our security policy
+>      Policy: %url%/security-policy
+>      # Our security acknowledgments page
+>      Acknowledgments: %url%/hall-of-fame
 
 The text you enter is automatically supplemented with the "`Expires: `" date based on the other input fields and the "`Canonical: `" link to the "`security.txt`" file.
 In addition, all instances of "`%url%`" in the text above are replaced with the website’s URL (a URL beginning with "`https://`" or "`http://`". The latter format is not permitted according to RFC 9116 but may occur on development servers). For multilingual websites, the replaced URL does NOT include the language code (such as "`/en`"); if needed, you must enter such a code in the text field! This replacement is useful for testing this plugin on development and staging servers.
@@ -110,7 +115,7 @@ If this field specifies a web URI, it must begin with "`https://`".
 
 ## Requirements
 
-This plugin was developed using **Kirby 5.x** and has been tested up to **Kirby 3.x**.
+This plugin was developed using **Kirby 5.x** and has been tested up to and including **Kirby 3.x** and **Kirby 6.x**.
 
 It does not work as is with older versions of Kirby.
 
@@ -122,7 +127,7 @@ This plugin is provided "**as is**" with no guarantee. Use it at your own risk a
 
 ## License
 
-[**MIT**](https://github.com/HeinerEF/kirby-securitytxt/blob/main/LICENSE.md)
+[**MIT**](LICENSE.md)
 
 It is not permitted to use this plugin in any project that promotes racism, sexism, homophobia, animal abuse, violence or any form of hate speech.
 
