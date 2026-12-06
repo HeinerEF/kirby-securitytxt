@@ -78,7 +78,7 @@ Kirby::plugin(
           'Expires: ' . $expiresDate."\n";
 
           /**
-           * @Todo: add code for the "PGP Signature" of $securitytxt here, if you need this option
+           * @Todo: add code for the "PGP Signature" of $securitytxt here
            */
 
           return new Response($securitytxt, 'text/plain');
