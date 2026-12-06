@@ -10,6 +10,7 @@ Details on how to set up these input fields are described in the "**Setup**" sec
 
 ![the SecurityTxt plugin](docs/screenshot_security-panel.png "security.txt in accordance with RFC 9116")
 
+
 ## Installation
 
 ### Download
@@ -19,11 +20,13 @@ Details on how to set up these input fields are described in the "**Setup**" sec
 Rename the **extracted** folder to `heineref_securitytxt` and copy it into the `site/plugins/` directory in your Kirby project. If it does not exist, create a new directory `site/plugins/` first.
 This file `README.md` therefore receives the path `site/plugins/heineref_securitytxt/README.md`.
 
+
 ### Composer
 
 ```html
 composer require HeinerEF/kirby-securitytxt
 ```
+
 
 ### Git submodule
 
@@ -36,11 +39,14 @@ git submodule add https://github.com/HeinerEF/kirby-securitytxt.git site/plugins
 
 ## Setup
 
-### Other translations
+### Languages
 
-Place your translation files for other languages (they must be PHP files) in the plugin's "./translations" subfolder.
+The plugin includes German and English language support for the Blueprint.
+
+Place your translation PHP files for other languages in the plugin's "./translations" subfolder.
 
 That's it, **no** configuration needed.
+
 
 ### Blueprint
 
@@ -130,6 +136,7 @@ This plugin is provided "**as is**" with no guarantee. Use it at your own risk a
 [**MIT**](LICENSE.md)
 
 It is not permitted to use this plugin in any project that promotes racism, sexism, homophobia, animal abuse, violence or any form of hate speech.
+
 
 ## Credits
 

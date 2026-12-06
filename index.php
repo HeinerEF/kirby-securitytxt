@@ -53,6 +53,7 @@ Kirby::plugin(
 
           };
 
+
           if (site()->securityoptions() == 'date') {
 
             $expiresDate = site()->securityexpires()->toDate('Y-m-d\TH:i:s\Z');
