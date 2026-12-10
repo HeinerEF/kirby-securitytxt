@@ -47,6 +47,7 @@ Place your translation PHP files for other languages in the plugin's "./translat
 
 That's it, **no** configuration needed.
 
+This all will work for websites with or without multilanguage support.
 
 ### Blueprint
 
